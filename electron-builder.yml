@@ -1,0 +1,20 @@
+appId: dev.ringmaster.companion
+productName: The Ringmaster
+copyright: Original art and code
+directories:
+  output: release
+  buildResources: build
+files:
+  - dist/**/*
+  - assets/trayTemplate*.png
+  - claude-hooks/**/*
+  - package.json
+# Reuse the Electron that `npm install` already downloaded (no extra download).
+electronDist: node_modules/electron/dist
+mac:
+  target: dir
+  category: public.app-category.developer-tools
+  icon: build/icon.png
+  identity: null              # signed ad-hoc afterwards (see "npm run dist")
+  extendInfo:
+    LSUIElement: true         # menu-bar app: no Dock icon by default

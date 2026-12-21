@@ -1,0 +1,230 @@
+{
+  "main/activityServer.ts": {
+    "mtime": 1796402372.0,
+    "seen": 1796516726.443557,
+    "ast_hash": "6ca05a4279b1c9365ffe1e9ed9e7a8a4",
+    "semantic_hash": ""
+  },
+  "main/appProtocol.ts": {
+    "mtime": 1796399718.0,
+    "seen": 1796516726.44356,
+    "ast_hash": "2597854cf87038a80f884c5f396f8ce4",
+    "semantic_hash": ""
+  },
+  "main/diagnostics.ts": {
+    "mtime": 1796399293.0,
+    "seen": 1796516726.443562,
+    "ast_hash": "54ed7550c7cb2c6c3694fcc7c0fca413",
+    "semantic_hash": ""
+  },
+  "main/main.ts": {
+    "mtime": 1796403237.0,
+    "seen": 1796516726.443562,
+    "ast_hash": "065fa5a38080e386047028fed0718060",
+    "semantic_hash": ""
+  },
+  "main/monitor.ts": {
+    "mtime": 1796399370.0,
+    "seen": 1796516726.443563,
+    "ast_hash": "d5291fbe2453df7b9968df2e4708d648",
+    "semantic_hash": ""
+  },
+  "main/moodDirector.ts": {
+    "mtime": 1796399992.0,
+    "seen": 1796516726.443564,
+    "ast_hash": "629f85c0b026ef5fe7dfb02de962ac57",
+    "semantic_hash": ""
+  },
+  "main/paths.ts": {
+    "mtime": 1796399223.0,
+    "seen": 1796516726.4435651,
+    "ast_hash": "78fc8b7ec69f1ae399a8a1325ffedfd7",
+    "semantic_hash": ""
+  },
+  "main/preload.ts": {
+    "mtime": 1796403237.0,
+    "seen": 1796516726.443566,
+    "ast_hash": "e6ce6258490523765626e3e7956a4871",
+    "semantic_hash": ""
+  },
+  "main/sessionRegistry.ts": {
+    "mtime": 1796399255.0,
+    "seen": 1796516726.443566,
+    "ast_hash": "a6aa18f6c13742e225d2551b3934a8bf",
+    "semantic_hash": ""
+  },
+  "main/settingsPreload.ts": {
+    "mtime": 1796403237.0,
+    "seen": 1796516726.443567,
+    "ast_hash": "2b31302b568662d7c263b321c6f74c08",
+    "semantic_hash": ""
+  },
+  "main/settingsStore.ts": {
+    "mtime": 1796403206.0,
+    "seen": 1796516726.4435682,
+    "ast_hash": "af46c45221572ed0b4302131bedc8e5f",
+    "semantic_hash": ""
+  },
+  "main/settingsWindow.ts": {
+    "mtime": 1796403237.0,
+    "seen": 1796516726.4435682,
+    "ast_hash": "b7c313c56822a20df1300221324693e9",
+    "semantic_hash": ""
+  },
+  "main/tray.ts": {
+    "mtime": 1796403237.0,
+    "seen": 1796516726.443569,
+    "ast_hash": "0be8c8fc8dd0c8142213fbe418974af8",
+    "semantic_hash": ""
+  },
+  "main/validate.ts": {
+    "mtime": 1796399209.0,
+    "seen": 1796516726.44357,
+    "ast_hash": "dc80d9608359c7c180231735744268b7",
+    "semantic_hash": ""
+  },
+  "main/windowManager.ts": {
+    "mtime": 1796403237.0,
+    "seen": 1796516726.44357,
+    "ast_hash": "40eca52d226463da6ef313b8128ec20f",
+    "semantic_hash": ""
+  },
+  "renderer/character/SpeechBubble.ts": {
+    "mtime": 1796402693.0,
+    "seen": 1796516726.4435709,
+    "ast_hash": "2d487832f1a84f5162d3bb6e6095ced6",
+    "semantic_hash": ""
+  },
+  "renderer/character/animationController.ts": {
+    "mtime": 1796399451.0,
+    "seen": 1796516726.443572,
+    "ast_hash": "1286c5811d7eee8e06c66751a5aeb29a",
+    "semantic_hash": ""
+  },
+  "renderer/character/animator.ts": {
+    "mtime": 1796402098.0,
+    "seen": 1796516726.443572,
+    "ast_hash": "8b5031c5b40faee1f2079ae5332d6b7d",
+    "semantic_hash": ""
+  },
+  "renderer/character/don.ts": {
+    "mtime": 1796399811.0,
+    "seen": 1796516726.443573,
+    "ast_hash": "94a0a67b8e633b9e4a61ec7ed43dd77f",
+    "semantic_hash": ""
+  },
+  "renderer/character/effects.ts": {
+    "mtime": 1796403361.0,
+    "seen": 1796516726.443573,
+    "ast_hash": "fb7efa0bb88784288a9c236a03c5a0b0",
+    "semantic_hash": ""
+  },
+  "renderer/character/main.ts": {
+    "mtime": 1796403472.0,
+    "seen": 1796516726.443574,
+    "ast_hash": "a3fecb68d35fe4756c59ea0106e0ad5e",
+    "semantic_hash": ""
+  },
+  "renderer/character/moves.ts": {
+    "mtime": 1796402372.0,
+    "seen": 1796516726.4435751,
+    "ast_hash": "2ea5d8634c7b8e0437ee2e469affeb97",
+    "semantic_hash": ""
+  },
+  "renderer/character/rig.ts": {
+    "mtime": 1796402047.0,
+    "seen": 1796516726.443576,
+    "ast_hash": "a2c44035487cf52b1b2f64347adb462d",
+    "semantic_hash": ""
+  },
+  "renderer/character/ringmaster.ts": {
+    "mtime": 1796403460.0,
+    "seen": 1796516726.443576,
+    "ast_hash": "bf08402b09edee1b9c6f3d39a6492bb2",
+    "semantic_hash": ""
+  },
+  "renderer/character/sound.ts": {
+    "mtime": 1796399487.0,
+    "seen": 1796516726.443577,
+    "ast_hash": "661ef728cb299f1153c88b017b722c33",
+    "semantic_hash": ""
+  },
+  "renderer/character/spriteManager.ts": {
+    "mtime": 1796399660.0,
+    "seen": 1796516726.443577,
+    "ast_hash": "e7b76463846af570c595503a8bc1a7d0",
+    "semantic_hash": ""
+  },
+  "renderer/dialogue/dialogueEngine.ts": {
+    "mtime": 1796399435.0,
+    "seen": 1796516726.443578,
+    "ast_hash": "da14f949b8d2e35ed675477fbf431ba2",
+    "semantic_hash": ""
+  },
+  "renderer/dialogue/dialogues.ts": {
+    "mtime": 1796402252.0,
+    "seen": 1796516726.443579,
+    "ast_hash": "f19c1dbf0c025cd63b651fa754e0207f",
+    "semantic_hash": ""
+  },
+  "renderer/settings/SettingsMenu.tsx": {
+    "mtime": 1796403370.0,
+    "seen": 1796516726.443579,
+    "ast_hash": "894c6a793aaf91833a142ccc4110b80f",
+    "semantic_hash": ""
+  },
+  "renderer/settings/main.tsx": {
+    "mtime": 1796402372.0,
+    "seen": 1796516726.44358,
+    "ast_hash": "8e341e535f7c2829fa0a7243cf6ed144",
+    "semantic_hash": ""
+  },
+  "renderer/settings/retro.css": {
+    "mtime": 1796403370.0,
+    "seen": 1796516726.4435809,
+    "ast_hash": "8fdb060afe6bad1be4030292a3d9525a",
+    "semantic_hash": ""
+  },
+  "renderer/styles/character.css": {
+    "mtime": 1796403361.0,
+    "seen": 1796516726.4435809,
+    "ast_hash": "b176591b61083cd05126a2a7ab4baf09",
+    "semantic_hash": ""
+  },
+  "renderer/styles/fonts.css": {
+    "mtime": 1796399606.0,
+    "seen": 1796516726.443582,
+    "ast_hash": "d73b3595b9a48921893d4d40fba7b152",
+    "semantic_hash": ""
+  },
+  "shared/config.ts": {
+    "mtime": 1796403206.0,
+    "seen": 1796516726.443583,
+    "ast_hash": "7709efe80a7edf77a62bacdee9a3d4b2",
+    "semantic_hash": ""
+  },
+  "shared/types.ts": {
+    "mtime": 1796403206.0,
+    "seen": 1796516726.443583,
+    "ast_hash": "0ce6b8a38b097228cbb410d3498fd4bb",
+    "semantic_hash": ""
+  },
+  "renderer/character/index.html": {
+    "mtime": 1796403361.0,
+    "seen": 1796516726.443584,
+    "ast_hash": "59274abb096489a9760c956c05f8d62d",
+    "semantic_hash": ""
+  },
+  "renderer/settings/index.html": {
+    "mtime": 1796399755.0,
+    "seen": 1796516726.443585,
+    "ast_hash": "ce2a31b6e205f75a4cb67161a08f0a58",
+    "semantic_hash": ""
+  },
+  "renderer/styles/OFL-press-start-2p.txt": {
+    "mtime": 1796398940.0,
+    "seen": 1796516726.443585,
+    "ast_hash": "1baa75dd221245d109abf3464dbcae45",
+    "semantic_hash": ""
+  }
+}

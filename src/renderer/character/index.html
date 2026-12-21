@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob:; connect-src 'self'">
+  <title>The Ringmaster</title>
+</head>
+<body>
+  <div id="stage" hidden>
+    <div id="world"><div id="rigHost"></div></div>
+  </div>
+  <div id="fx"></div>
+  <div id="bubble" aria-live="polite"><span id="bubble-text"></span></div>
+  <div id="targetLayer" hidden>
+    <div id="targetMarker">
+      <svg viewBox="0 0 64 64" width="64" height="64"><circle cx="32" cy="32" r="29" fill="#fffaf0" stroke="#1d1720" stroke-width="3"/>
+        <circle cx="32" cy="32" r="21" fill="#b8263c"/><circle cx="32" cy="32" r="13" fill="#fffaf0"/><circle cx="32" cy="32" r="6" fill="#b8263c"/>
+        <path d="M32 0 v10 M32 54 v10 M0 32 h10 M54 32 h10" stroke="#1d1720" stroke-width="3"/></svg>
+      <div id="targetCard">
+        <b>Drag this target onto Claude's build status</b>
+        <span>The Ringmaster will walk over and whip it while Claude works.</span>
+        <div><button id="targetSave">✓ Save target</button><button id="targetCancel">Cancel</button></div>
+      </div>
+    </div>
+  </div>
+  <script type="module" src="./main.ts"></script>
+</body>
+</html>
