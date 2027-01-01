@@ -14,7 +14,7 @@
 
 set -euo pipefail
 
-REPO_URL="${REPO_URL:-https://github.com/Sparsshhh/Claude-Productivity-Whip.git}"
+REPO_URL="${REPO_URL:-https://github.com/Sparsshhh/ringmaster.git}"
 BRANCH="${BRANCH:-main}"
 MESSAGE="${1:-The Ringmaster: a desktop companion that whips Claude Code}"
 
